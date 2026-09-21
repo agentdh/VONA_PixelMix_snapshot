@@ -1,9 +1,7 @@
 name: Keep v1.0.3_13 as latest snapshot
 
 on:
-  push:
-    paths:
-      - '.github/workflows/cleanup-after-v1.0.3_13.yml'
+  # Historical cleanup only. Do not run automatically on new snapshot tag pushes.
   workflow_dispatch:
 
 permissions:
